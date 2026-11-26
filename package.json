@@ -1,0 +1,14 @@
+{
+  "name": "divimerce-test-automation",
+  "version": "1.0.0",
+  "description": "One-click automated test suite for DiviMerce modules on a Divi theme site, across devices.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "playwright": "^1.61.1"
+  }
+}

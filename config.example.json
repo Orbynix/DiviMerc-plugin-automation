@@ -1,0 +1,49 @@
+{
+  "siteUrl": "http://divimerce.local",
+
+  "login": {
+    "required": false,
+    "loginUrl": "http://divimerce.local/wp-login.php",
+    "username": "",
+    "password": ""
+  },
+
+  "pages": [
+    {
+      "label": "Single Product - Simple",
+      "url": "/product/sample-simple-product/",
+      "modules": ["AddToCart", "ProductGallery", "ProductMeta", "ProductBadge", "ProductTabs", "ProductShare", "SizeChart", "ProductStockProgressBar", "ProductSaleCount", "ProductLiveVisitor"]
+    },
+    {
+      "label": "Single Product - Variable",
+      "url": "/product/sample-variable-product/",
+      "modules": ["AddToCart", "VariationSwatches", "ProductGallery"]
+    },
+    {
+      "label": "Shop Archive",
+      "url": "/shop/",
+      "modules": ["Wishlist", "Compare", "ProductQuickView", "MiniCart"]
+    },
+    {
+      "label": "Cart Page",
+      "url": "/cart/",
+      "modules": ["MiniCart", "FreeShippingBar"]
+    }
+  ],
+
+  "devices": [
+    "Desktop 1920",
+    "Laptop 1366",
+    "iPad Mini",
+    "iPad Mini landscape",
+    "iPhone 13",
+    "iPhone SE"
+  ],
+
+  "options": {
+    "headless": true,
+    "screenshotOnFailureOnly": true,
+    "timeoutMs": 15000,
+    "slowMoMs": 0
+  }
+}
